@@ -1,0 +1,431 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    background-color: #0693ff;
+    padding: 20px 0;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nav {
+    margin-top: 10px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.nav-list a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 3px;
+}
+
+.nav-list a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #fff;
+    transition: width 0.3s ease-in-out;
+}
+
+.nav-list a:hover::after {
+    width: 100%;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #0765f2, #03f7ff, #0891ec);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+.cta-btn {
+    background-color: #fff;
+    color: #0d6efd;
+    padding: 14px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cta-btn:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-2px);
+}
+
+/* Sobre */
+.sobre {
+    padding: 80px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* Contato */
+.contato {
+    padding: 80px 20px;
+    background-color: #f1f1f1;
+}
+
+.contato h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.contato label {
+    text-align: left;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.contato input,
+.contato textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.contato input:focus,
+.contato textarea:focus {
+    border-color: #0693ff;
+    outline: none;
+}
+
+.contato button {
+    background-color: #1487fa;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.contato button:hover {
+    background-color: #084298;
+}
+
+.form-status {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background-color: #0d85fd;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.95rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    .cta-btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .contato form {
+        padding: 20px;
+    }
+}
+
+.form-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Seção Hero */
+.hero {
+    background-color: #f5f5f5; /* ou qualquer cor de fundo desejada */
+    padding: 60px 20px;
+    text-align: center; /* Centraliza o texto horizontalmente */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh; /* Ajuste conforme necessário */
+}
+
+.hero .container {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Seção Hero */
+.hero {
+    background-color: #f5f5f5;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh; /* Ocupa a tela inteira */
+}
+
+/* Container centralizado com largura máxima */
+.hero .container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Título */
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+/* Frase adicional */
+.hero p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+/* Seção Hero */
+.hero {
+    background-color: #f5f5f5;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh;
+}
+
+/* Container centralizado */
+.hero .container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Bloco de texto com largura consistente */
+.hero-text {
+    max-width: 600px; /* Ajuste conforme necessário */
+    margin: 0 auto 30px auto;
+}
+
+/* Título */
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+/* Frase */
+.hero p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 0; /* remove margens extras */
+}
+
+
+.form-status {
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Estilo para sucesso */
+.form-status.success {
+    background-color: #e6ffed;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+/* Estilo para erro */
+.form-status.error {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
+
+.form-status {
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 1rem;
+    text-align: center;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    display: none; /* começa escondido */
+    opacity: 1;
+}
+
+/* Erro */
+.form-status.error {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
+
+/* Sucesso */
+.form-status.success {
+    background-color: #e6ffed;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+
+/* Estilo para o título principal */
+.hero h2 {
+  font-size: 2.5rem; /* 40px */
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Frase abaixo do título */
+.hero p {
+  font-size: 1.25rem; /* 20px */
+  text-align: center;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto 20px;
+}
+
+/* Texto padrão */
+body {
+  font-size: 1rem; /* 16px */
+  line-height: 1.6;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Botão */
+.cta-btn {
+  font-size: 1rem; /* 16px */
+  padding: 12px 24px;
+}
+
+@media (max-width: 600px) {
+  .hero h2 {
+    font-size: 2rem; /* 32px no telemóvel */
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+}
